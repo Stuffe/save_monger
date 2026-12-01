@@ -49,7 +49,7 @@ type ComponentKind* = enum
   com_register_word = 39
   com_level_output_8_pin = 40
   com_level_delay_gate = 41
-  com_mux = 42
+  com_mux_word = 42
   com_decoder_1 = 43
   com_decoder_2 = 44
   com_decoder_3 = 45
@@ -73,7 +73,7 @@ type ComponentKind* = enum
   com_level_input_2_pin = 63
   com_level_input_3_pin = 64
   com_level_input_4_pin = 65
-  com_deleted_16 = 66
+  com_mux_bit = 66
   com_deleted_17 = 67
   com_level_output_1_pin = 68
   com_level_output_word = 69
@@ -100,7 +100,7 @@ type ComponentKind* = enum
   com_static_value = 90
   com_screen = 91
   com_time = 92
-  com_keyboard = 93
+  com_input_event = 93
   com_static_eval = 94
   com_verilog_input = 95
   com_verilog_output = 96
@@ -137,7 +137,7 @@ const UNUSED_COMPONENTS* = {
   com_none, com_deleted_1, com_deleted_2, com_deleted_3,
   com_deleted_7, com_deleted_8, com_deleted_9, com_deleted_10,
   com_deleted_11, com_deleted_12, com_deleted_13, com_deleted_14, com_deleted_15,
-  com_deleted_16, com_deleted_17, com_deleted_18, com_deleted_19, com_deleted_20,
+  com_deleted_17, com_deleted_18, com_deleted_19, com_deleted_20,
 }
 const ARCHITECTURE_KINDS* = {com_level_input_switched, com_level_output_switched}
 const WATCHABLE_KINDS* = {
@@ -256,7 +256,7 @@ const COMPONENT_DEFAULT_SETTING* = {
   com_level_gate: @[0'u64],
   com_level_delay_gate: @[0'u64, 0'u64],
   com_segment_display: @[0'u64],
-  com_keyboard: @[0'u64],
+  com_input_event: @[0'u64],
   com_static_indexer: @[0'u64],
   com_ram: @[0'u64, 0'u64, 0'u64],
   com_push_button: @[0'u64],
