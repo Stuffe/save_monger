@@ -48,7 +48,7 @@ type ComponentKind* = enum
   com_counter = 38
   com_register_word = 39
   com_level_output_8_pin = 40
-  com_level_delay_gate = 41
+  com_deleted_4 = 41
   com_mux_word = 42
   com_decoder_1 = 43
   com_decoder_2 = 44
@@ -254,7 +254,6 @@ const COMPONENT_DEFAULT_SETTING* = {
   com_cc_input: @[2'u64],
   com_cc_output: @[0'u64],
   com_level_gate: @[0'u64],
-  com_level_delay_gate: @[0'u64, 0'u64],
   com_segment_display: @[0'u64],
   com_input_event: @[0'u64],
   com_static_indexer: @[0'u64],
